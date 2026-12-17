@@ -20,3 +20,5 @@ live; none of those belong in this folder.
 
 <!-- Append settled decisions with dates. Not open questions — those stay in conversation
      until they settle. -->
+
+- 2026-12-17. Snow Felony uses classic scripts, Canvas 2D and synthesized audio so the game opens offline. Jobs repeat in a free-roaming city. The garage clears pursuit and repairs cars.
